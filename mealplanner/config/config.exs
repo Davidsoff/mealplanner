@@ -35,4 +35,7 @@ config :logger, :console,
 
 config :phoenix, :json_library, Jason
 
+config :mealplanner, :shopping_cart_provider,
+  adapter: Mealplanner.ShoppingCart.StubProvider
+
 import_config "#{config_env()}.exs"

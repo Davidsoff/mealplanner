@@ -10,7 +10,8 @@ defmodule Mealplanner.Application do
       {Phoenix.PubSub, name: Mealplanner.PubSub},
       {Finch, name: Mealplanner.Finch},
       {Telemetry.Metrics.ConsoleReporter, []},
-      MealplannerWeb.Endpoint
+      MealplannerWeb.Endpoint,
+      Mealplanner.MealPlanStore
     ]
 
     opts = [strategy: :one_for_one, name: Mealplanner.Supervisor]
